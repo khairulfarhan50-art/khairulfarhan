@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Diana!</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+        .breathing {
+            width: 200px;
+            height: 200px;
+            background-image: url('your-photo-url.jpg'); /* Replace with your photo URL */
+            background-size: cover;
+            border-radius: 100%;
+            animation: breathing 4s ease-in-out infinite;
+        }
+        @keyframes breathing {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+        .message {
+            margin-top: 20px;
+            font-size: 24px;
+            opacity: 0;
+            animation: typing 5s steps(30, end), fading 1s forwards 5s;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+        @keyframes typing {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+        @keyframes fading {
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="breathing"></div>
+    <div class="message">Happy Birthday Diana! Wishing you all the joy and happiness on your special day!</div>
+</body>
+</html>
